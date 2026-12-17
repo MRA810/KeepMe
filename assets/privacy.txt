@@ -1,0 +1,31 @@
+KeepMe privacy policy
+Effective 17 December 2026
+
+KeepMe keeps your notes on your phone. We do not collect, see, sell or share any of your data.
+
+What is stored
+Your checklists, text notes, drawings, the images you add to them and your settings are saved in the app's private storage on your device. KeepMe has no accounts, no ads and no analytics, and the app does not have permission to use the internet.
+
+Backups
+A backup file is created only when you choose "Save backup". You decide where it goes. The file is not encrypted, so anyone who can open it can read your notes. If you save it to a service such as Google Drive, that service's privacy policy applies to it. KeepMe's data is left out of Android's automatic cloud backup. If you copy your apps to a new phone with Android's device transfer, your notes may be moved with it.
+
+Permissions
+Notifications: to show shopping reminders.
+Alarms and reminders: to show them on time.
+Run at startup: to restore reminders after the phone restarts.
+Vibration: for reminder notifications.
+
+Images
+When you add an image, Android's own picker opens and KeepMe receives a copy of only the image you choose.
+
+Deleting your data
+Delete notes in the app, or uninstall KeepMe to remove everything it stored. Backup files you saved elsewhere must be deleted there.
+
+Children
+KeepMe collects no data from anyone, including children.
+
+Changes
+If this policy changes, the new version will be included in an app update with a new date.
+
+Contact
+Use the developer contact details on KeepMe's store page.

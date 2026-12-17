@@ -1,0 +1,43 @@
+<!-- Made by tool/make_icons.py. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#8FE3C0"
+        android:pathData="M43.10,30.87 L49.04,29.93 C52.10,29.45 53.48,30.44 53.96,33.51 L55.70,44.55 C56.19,47.60 55.19,48.98 52.13,49.47 L46.18,50.41 C43.13,50.89 41.75,49.89 41.26,46.84 L39.52,35.79 C39.04,32.73 40.03,31.36 43.10,30.87 Z"/>
+    <path android:strokeColor="#2E1160" android:strokeWidth="2.06" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M43.47,37.08 L46.12,39.01 L49.80,33.64"/>
+    <path android:fillColor="#FFF4E4"
+        android:pathData="M63.30,33.14 L68.20,27.71 L69.97,34.80 Z"/>
+    <path android:fillColor="#FF9EC4"
+        android:pathData="M65.99,30.17 L68.20,27.71 L68.99,30.93 Z"/>
+    <path android:fillColor="#FFD166"
+        android:pathData="M63.30,33.14 L69.97,34.80 L66.44,48.99 L59.76,47.33 Z"/>
+    <path android:strokeColor="#CDB4F6" android:strokeWidth="3.78" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M28.63,41.10 L32.07,41.10 C34.65,41.10 35.51,42.39 36.11,44.54 L38.52,52.71"/>
+    <path android:fillColor="#FF9EC4"
+        android:pathData="M41.79,75.07 C41.79,72.60 43.79,70.60 46.26,70.60 C48.73,70.60 50.73,72.60 50.73,75.07 C50.73,77.54 48.73,79.54 46.26,79.54 C43.79,79.54 41.79,77.54 41.79,75.07 Z"/>
+    <path android:fillColor="#FF9EC4"
+        android:pathData="M60.71,75.07 C60.71,72.60 62.71,70.60 65.18,70.60 C67.65,70.60 69.65,72.60 69.65,75.07 C69.65,77.54 67.65,79.54 65.18,79.54 C62.71,79.54 60.71,77.54 60.71,75.07 Z"/>
+    <path android:fillColor="#FFF4E4"
+        android:pathData="M44.80,76.10 C44.80,75.29 45.45,74.64 46.26,74.64 C47.07,74.64 47.72,75.29 47.72,76.10 C47.72,76.91 47.07,77.56 46.26,77.56 C45.45,77.56 44.80,76.91 44.80,76.10 Z"/>
+    <path android:fillColor="#FFF4E4"
+        android:pathData="M63.72,76.10 C63.72,75.29 64.37,74.64 65.18,74.64 C65.99,74.64 66.64,75.29 66.64,76.10 C66.64,76.91 65.99,77.56 65.18,77.56 C64.37,77.56 63.72,76.91 63.72,76.10 Z"/>
+    <path android:fillColor="#FFF4E4"
+        android:pathData="M46.69,42.39 L64.75,42.39 C72.80,42.39 75.93,45.52 75.93,53.57 L75.93,60.45 C75.93,68.50 72.80,71.63 64.75,71.63 L46.69,71.63 C38.64,71.63 35.51,68.50 35.51,60.45 L35.51,53.57 C35.51,45.52 38.64,42.39 46.69,42.39 Z"/>
+    <path android:fillColor="#2E1160"
+        android:pathData="M45.40,54.86 C45.40,53.20 46.56,51.85 47.98,51.85 C49.40,51.85 50.56,53.20 50.56,54.86 C50.56,56.52 49.40,57.87 47.98,57.87 C46.56,57.87 45.40,56.52 45.40,54.86 Z"/>
+    <path android:fillColor="#2E1160"
+        android:pathData="M60.88,54.86 C60.88,53.20 62.04,51.85 63.46,51.85 C64.88,51.85 66.04,53.20 66.04,54.86 C66.04,56.52 64.88,57.87 63.46,57.87 C62.04,57.87 60.88,56.52 60.88,54.86 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M47.98,53.74 C47.98,53.22 48.40,52.80 48.93,52.80 C49.45,52.80 49.87,53.22 49.87,53.74 C49.87,54.26 49.45,54.69 48.93,54.69 C48.40,54.69 47.98,54.26 47.98,53.74 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M63.46,53.74 C63.46,53.22 63.88,52.80 64.41,52.80 C64.93,52.80 65.35,53.22 65.35,53.74 C65.35,54.26 64.93,54.69 64.41,54.69 C63.88,54.69 63.46,54.26 63.46,53.74 Z"/>
+    <path android:fillColor="#FF9EC4"
+        android:pathData="M40.24,60.45 C40.24,59.41 41.51,58.56 43.08,58.56 C44.65,58.56 45.92,59.41 45.92,60.45 C45.92,61.49 44.65,62.34 43.08,62.34 C41.51,62.34 40.24,61.49 40.24,60.45 Z"/>
+    <path android:fillColor="#FF9EC4"
+        android:pathData="M65.52,60.45 C65.52,59.41 66.79,58.56 68.36,58.56 C69.93,58.56 71.20,59.41 71.20,60.45 C71.20,61.49 69.93,62.34 68.36,62.34 C66.79,62.34 65.52,61.49 65.52,60.45 Z"/>
+    <path android:strokeColor="#2E1160" android:strokeWidth="1.98" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M51.85,59.16 C52.71,63.46 58.73,63.46 59.59,59.16"/>
+</vector>
